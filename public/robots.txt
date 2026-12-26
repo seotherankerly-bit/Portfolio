@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After connecting your live domain on Vercel, add:
+# Sitemap: https://yourdomain.com/sitemap.xml
